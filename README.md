@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @MortenEngberg
-- 👨‍🎓 I have a MScIT in IT, Communication and Organisation from Aarhus BSS - Aarhus University
+- 👨‍🎓 I have a MScIT in IT, Communication and Organisation from [Aarhus BSS - Aarhus University](https://bss.au.dk)
 - 👨‍💻 I'm a Test Consultant @ [Key2Quality](https://key2quality.dk)
 - 🚀 Founder of almostright
 - 📃 ISTQB & TMAP certified
